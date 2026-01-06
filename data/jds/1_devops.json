@@ -1,0 +1,33 @@
+{
+    "job_id": "jd_devops_001",
+    "title": "Senior DevOps Engineer",
+    "role": "DevOps Engineer",
+    "location": "India",
+    "experience_required": 6,
+    "employment_type": "Full-time",
+
+    "skills": [
+        "Python",
+        "Bash",
+        "AWS",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Jenkins",
+        "GitHub Actions",
+        "Prometheus",
+        "Grafana"
+    ],
+
+    "responsibilities": [
+        "Design and manage AWS infrastructure",
+        "Build and maintain CI/CD pipelines",
+        "Manage Kubernetes clusters",
+        "Implement monitoring and alerting",
+        "Collaborate with engineering teams"
+    ],
+
+    "text": "Senior DevOps Engineer with strong experience in AWS, Kubernetes, Docker, Terraform, and CI/CD pipelines. The role involves managing cloud infrastructure, automating deployments, and ensuring system reliability."
+    
+}

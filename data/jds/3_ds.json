@@ -1,0 +1,29 @@
+{
+    "job_id": "jd_ds_003",
+    "title": "Data Scientist",
+    "role": "Data Scientist",
+    "location": "India",
+    "experience_required": 4,
+    "employment_type": "Full-time",
+
+    "skills": [
+        "Python",
+        "R",
+        "Machine Learning",
+        "Scikit-learn",
+        "TensorFlow",
+        "Pandas",
+        "NumPy",
+        "Data Analysis"
+    ],
+
+    "responsibilities": [
+        "Build machine learning models",
+        "Analyze structured datasets",
+        "Communicate insights to stakeholders",
+        "Collaborate with engineering teams"
+    ],
+
+    "text": "Data Scientist with strong background in machine learning, Python, and data analysis. Experience with scikit-learn, TensorFlow, and statistical modeling is required."
+    
+}

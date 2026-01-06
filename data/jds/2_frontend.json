@@ -1,0 +1,28 @@
+{
+    "job_id": "jd_frontend_002",
+    "title": "Senior Frontend Engineer",
+    "role": "Frontend Engineer",
+    "location": "India",
+    "experience_required": 5,
+    "employment_type": "Full-time",
+
+    "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Redux",
+        "HTML",
+        "CSS",
+        "Tailwind CSS"
+    ],
+
+    "responsibilities": [
+        "Develop scalable frontend applications",
+        "Optimize UI performance",
+        "Collaborate with backend engineers",
+        "Maintain component libraries"
+    ],
+
+    "text": "Frontend Engineer with expertise in React, Next.js, and TypeScript. Responsible for building high-performance web applications and collaborating with backend teams."
+}
